@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#10100f" />
+    <meta name="description" content="Портфолио Сергея Алфёрова: 3D-визуализация автомобилей, предметов и пространств." />
+    <title>Сергей Алфёров — 3D-портфолио</title>
+    <link rel="preload" as="image" href="assets/tesla-front.jpg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Сергей Алфёров, на главную">
+        <span class="brand-mark">СА</span>
+        <span class="brand-name">Сергей Алфёров<span class="brand-role">3D / VISUALS</span></span>
+      </a>
+      <nav class="navigation" aria-label="Основная навигация">
+        <a href="#works">Работы <span>06</span></a>
+        <a href="#about">О подходе</a>
+      </nav>
+      <a class="top-link" href="#works">Смотреть проекты <span aria-hidden="true">↘</span></a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> 3D-художник · визуализация</p>
+          <h1 id="hero-title">Форма.<br />Свет.<br /><span>Характер.</span></h1>
+          <div class="hero-bottom">
+            <p>Создаю образы, в которых детали работают на целое — от первого наброска до финального кадра.</p>
+            <a class="round-link" href="#works" aria-label="Перейти к работам">↓</a>
+          </div>
+        </div>
+        <a class="hero-art" href="#works" aria-label="Перейти к галерее работ">
+          <img src="assets/tesla-front.jpg" alt="Фронтальный 3D-рендер автомобиля в тёмной студии" />
+          <span class="hero-art-label"><span>ИЗБРАННОЕ</span><strong>Объекты и пространства</strong></span>
+          <span class="hero-art-index">01 — 06</span>
+        </a>
+        <div class="hero-index"><span>ПОРТФОЛИО</span><span>2026</span><span>01 / 06</span></div>
+      </section>
+
+      <section class="works section-wrap" id="works" aria-labelledby="works-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">01 — ИЗБРАННЫЕ ПРОЕКТЫ</p>
+            <h2 id="works-title">Работы<span class="accent-dot">.</span></h2>
+          </div>
+          <p class="section-note">Рендеры и эксперименты<br />с формой, фактурой и светом.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Фильтр работ">
+          <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">Все <span>06</span></button>
+          <button class="filter" type="button" data-filter="transport" aria-pressed="false">Транспорт</button>
+          <button class="filter" type="button" data-filter="objects" aria-pressed="false">Объекты</button>
+          <button class="filter" type="button" data-filter="spaces" aria-pressed="false">Пространства</button>
+        </div>
+
+        <div class="gallery" id="gallery">
+          <button class="work-card work-card-wide" type="button" data-category="transport" data-image="assets/cybertruck.jpg" data-title="Cybertruck — форма и свет" data-description="Автомобиль · 3D-визуализация">
+            <span class="work-image"><img src="assets/cybertruck.jpg" alt="Угловатый электрический пикап в серой студии" loading="lazy" /><span class="view-mark" aria-hidden="true">↗</span></span>
+            <span class="work-meta"><span class="work-title">Cybertruck — форма и свет</span><span class="work-type">АВТОМОБИЛЬ · 3D</span></span>
+          </button>
+          <button class="work-card work-card-tall" type="button" data-category="transport" data-image="assets/tesla-front.jpg" data-title="Силуэт в студии" data-description="Автомобиль · студийный рендер">
+            <span class="work-image"><img src="assets/tesla-front.jpg" alt="Фронтальный вид чёрного автомобиля в студии" loading="lazy" /><span class="view-mark" aria-hidden="true">↗</span></span>
+            <span class="work-meta"><span class="work-title">Силуэт в студии</span><span class="work-type">АВТОМОБИЛЬ · РЕНДЕР</span></span>
+          </button>
+          <button class="work-card work-card-tall work-card-offset" type="button" data-category="transport" data-image="assets/night-garage.jpg" data-title="Ночная галерея" data-description="Автомобиль · световая композиция">
+            <span class="work-image"><img src="assets/night-garage.jpg" alt="Автомобиль в длинном пространстве с повторяющимися световыми пилонами" loading="lazy" /><span class="view-mark" aria-hidden="true">↗</span></span>
+            <span class="work-meta"><span class="work-title">Ночная галерея</span><span class="work-type">АВТОМОБИЛЬ · СВЕТ</span></span>
+          </button>
+          <button class="work-card work-card-wide" type="button" data-category="objects" data-image="assets/phones.jpg" data-title="N — цвет и материал" data-description="Дизайн устройств · продуктовый рендер">
+            <span class="work-image"><img src="assets/phones.jpg" alt="Три варианта корпуса смартфона в лиловом, графитовом и светло-голубом цвете" loading="lazy" /><span class="view-mark" aria-hidden="true">↗</span></span>
+            <span class="work-meta"><span class="work-title">N — цвет и материал</span><span class="work-type">ОБЪЕКТЫ · ПРОДУКТ</span></span>
+          </button>
+          <button class="work-card work-card-wide" type="button" data-category="objects" data-image="assets/phone.jpg" data-title="Монолит" data-description="Дизайн устройства · предметная визуализация">
+            <span class="work-image"><img src="assets/phone.jpg" alt="Бордовый смартфон с тремя камерами на светлом фоне" loading="lazy" /><span class="view-mark" aria-hidden="true">↗</span></span>
+            <span class="work-meta"><span class="work-title">Монолит</span><span class="work-type">ОБЪЕКТЫ · МАТЕРИАЛ</span></span>
+          </button>
+          <button class="work-card work-card-tall" type="button" data-category="spaces" data-image="assets/room.jpg" data-title="Комната с видом" data-description="Интерьер · работа со светом">
+            <span class="work-image"><img src="assets/room.jpg" alt="Тёмная комната с рабочим местом и окном на вечерний город" loading="lazy" /><span class="view-mark" aria-hidden="true">↗</span></span>
+            <span class="work-meta"><span class="work-title">Комната с видом</span><span class="work-type">ПРОСТРАНСТВО · ИНТЕРЬЕР</span></span>
+          </button>
+        </div>
+        <p class="gallery-count" aria-live="polite">Показано 06 работ <span>·</span> 2026</p>
+      </section>
+
+      <section class="about section-wrap" id="about" aria-labelledby="about-title">
+        <p class="eyebrow">02 — О ПОДХОДЕ</p>
+        <div class="about-content">
+          <h2 id="about-title">Идея становится<br />видимой, когда <span>сходится всё.</span></h2>
+          <div class="about-aside">
+            <p>Форма задаёт настроение. Материал добавляет глубину. Свет собирает кадр воедино.</p>
+            <p>В этом портфолио — предметные и автомобильные визуализации, а также пространство, созданное как цельный образ.</p>
+          </div>
+        </div>
+        <div class="about-rule"><span>3D · ДИЗАЙН · ВИЗУАЛИЗАЦИЯ</span><span>СЕРГЕЙ АЛФЁРОВ</span></div>
+      </section>
+    </main>
+
+    <footer class="footer section-wrap">
+      <a class="brand" href="#top"><span class="brand-mark">СА</span><span class="brand-name">Сергей Алфёров<span class="brand-role">3D / VISUALS</span></span></a>
+      <span class="footer-copy">© 2026 · ПОРТФОЛИО</span>
+      <a class="back-top" href="#top">Наверх ↑</a>
+    </footer>
+
+    <dialog class="lightbox" aria-label="Просмотр работы">
+      <button class="lightbox-close" type="button" aria-label="Закрыть просмотр">×</button>
+      <button class="lightbox-arrow lightbox-prev" type="button" aria-label="Предыдущая работа">←</button>
+      <figure>
+        <img class="lightbox-image" src="" alt="" />
+        <figcaption><span class="lightbox-title"></span><span class="lightbox-description"></span></figcaption>
+      </figure>
+      <button class="lightbox-arrow lightbox-next" type="button" aria-label="Следующая работа">→</button>
+      <span class="lightbox-counter" aria-live="polite"></span>
+    </dialog>
+    <script src="script.js" defer></script>
+  </body>
+</html>
+
